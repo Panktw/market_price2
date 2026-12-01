@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T13:59:16.141+08:00",
+  "last_updated": "2026-12-01T14:20:59.701+08:00",
   "stocks": [
     {
       "symbol": "XYZ",
@@ -217,77 +217,77 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "market_cap": 0,
-      "price": 60448.38,
+      "price": 60396.38,
       "rank": 1
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "market_cap": 0,
-      "price": 1697.87,
+      "price": 1697.28,
       "rank": 2
     },
     {
       "symbol": "ADA",
       "name": "Cardano",
       "market_cap": 0,
-      "price": 0.151,
+      "price": 0.1508,
       "rank": 3
     },
     {
       "symbol": "USDT",
       "name": "Tether",
       "market_cap": 0,
-      "price": 0.99879,
+      "price": 0.99876,
       "rank": 4
     },
     {
       "symbol": "BNB",
       "name": "BNB",
       "market_cap": 0,
-      "price": 562.4,
+      "price": 561.8,
       "rank": 5
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "market_cap": 0,
-      "price": 73.42,
+      "price": 73.24,
       "rank": 6
     },
     {
       "symbol": "USDC",
       "name": "USDC",
       "market_cap": 0,
-      "price": 0.9997,
+      "price": 0.99969,
       "rank": 7
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "market_cap": 0,
-      "price": 0.9517,
+      "price": 0.9513,
       "rank": 8
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "market_cap": 0,
-      "price": 0.05949,
+      "price": 0.05934,
       "rank": 9
     },
     {
       "symbol": "TRX",
       "name": "TRON",
       "market_cap": 0,
-      "price": 0.2882,
+      "price": 0.2885,
       "rank": 10
     },
     {
       "symbol": "AVAX",
       "name": "Avalanche",
       "market_cap": 0,
-      "price": 6.64,
+      "price": 6.638,
       "rank": 11
     },
     {
@@ -308,28 +308,28 @@
       "symbol": "WBTC",
       "name": "Wrapped Bitcoin",
       "market_cap": 0,
-      "price": 60486.61,
+      "price": 60473.27,
       "rank": 14
     },
     {
       "symbol": "DOT",
       "name": "Polkadot",
       "market_cap": 0,
-      "price": 0.67,
+      "price": 0.672,
       "rank": 15
     },
     {
       "symbol": "LINK",
       "name": "Chainlink",
       "market_cap": 0,
-      "price": 9.358,
+      "price": 9.348,
       "rank": 16
     },
     {
       "symbol": "SUI",
       "name": "Sui",
       "market_cap": 0,
-      "price": 0.6774,
+      "price": 0.6773,
       "rank": 17
     },
     {
@@ -343,7 +343,7 @@
       "symbol": "NEAR",
       "name": "NEAR Protocol",
       "market_cap": 0,
-      "price": 3.269,
+      "price": 3.265,
       "rank": 19
     },
     {
@@ -357,7 +357,7 @@
       "symbol": "POL",
       "name": "Polygon",
       "market_cap": 0,
-      "price": 0.07602,
+      "price": 0.0758,
       "rank": 21
     }
   ]
