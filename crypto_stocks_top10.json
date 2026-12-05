@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T05:37:27.432+08:00",
+  "last_updated": "2026-12-06T05:54:12.831+08:00",
   "stocks": [
     {
       "symbol": "XYZ",
@@ -217,14 +217,14 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "market_cap": 0,
-      "price": 43876.58,
+      "price": 43677.15,
       "rank": 1
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "market_cap": 0,
-      "price": 1342.8,
+      "price": 1338.55,
       "rank": 2
     },
     {
@@ -245,49 +245,49 @@
       "symbol": "BNB",
       "name": "BNB",
       "market_cap": 0,
-      "price": 430.34,
+      "price": 428.42,
       "rank": 5
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "market_cap": 0,
-      "price": 57.23,
+      "price": 57.21,
       "rank": 6
     },
     {
       "symbol": "USDC",
       "name": "USDC",
       "market_cap": 0,
-      "price": 1.00032,
+      "price": 1.00033,
       "rank": 7
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "market_cap": 0,
-      "price": 0.7418,
+      "price": 0.7412,
       "rank": 8
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "market_cap": 0,
-      "price": 0.04481,
+      "price": 0.04486,
       "rank": 9
     },
     {
       "symbol": "TRX",
       "name": "TRON",
       "market_cap": 0,
-      "price": 0.2558,
+      "price": 0.2559,
       "rank": 10
     },
     {
       "symbol": "AVAX",
       "name": "Avalanche",
       "market_cap": 0,
-      "price": 5.389,
+      "price": 5.372,
       "rank": 11
     },
     {
@@ -308,56 +308,56 @@
       "symbol": "WBTC",
       "name": "Wrapped Bitcoin",
       "market_cap": 0,
-      "price": 43823.0,
+      "price": 43609.27,
       "rank": 14
     },
     {
       "symbol": "DOT",
       "name": "Polkadot",
       "market_cap": 0,
-      "price": 0.511,
+      "price": 0.51,
       "rank": 15
     },
     {
       "symbol": "LINK",
       "name": "Chainlink",
       "market_cap": 0,
-      "price": 7.386,
+      "price": 7.359,
       "rank": 16
     },
     {
       "symbol": "SUI",
       "name": "Sui",
       "market_cap": 0,
-      "price": 0.5676,
+      "price": 0.5648,
       "rank": 17
     },
     {
       "symbol": "LTC",
       "name": "Litecoin",
       "market_cap": 0,
-      "price": 32.82,
+      "price": 32.88,
       "rank": 18
     },
     {
       "symbol": "NEAR",
       "name": "NEAR Protocol",
       "market_cap": 0,
-      "price": 2.87,
+      "price": 2.842,
       "rank": 19
     },
     {
       "symbol": "BCH",
       "name": "Bitcoin Cash",
       "market_cap": 0,
-      "price": 156.6,
+      "price": 155.9,
       "rank": 20
     },
     {
       "symbol": "POL",
       "name": "Polygon",
       "market_cap": 0,
-      "price": 0.05918,
+      "price": 0.05911,
       "rank": 21
     }
   ]
