@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T10:05:42.238+08:00",
+  "last_updated": "2026-12-16T10:06:01.685+08:00",
   "stocks": [
     {
       "symbol": "XYZ",
@@ -224,7 +224,7 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "market_cap": 0,
-      "price": 44781.05,
+      "price": 44691.38,
       "rank": 1
     },
     {
@@ -252,14 +252,14 @@
       "symbol": "BNB",
       "name": "BNB",
       "market_cap": 0,
-      "price": 431.68,
+      "price": 432.58,
       "rank": 5
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "market_cap": 0,
-      "price": 55.36,
+      "price": 55.26,
       "rank": 6
     },
     {
@@ -280,21 +280,21 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "market_cap": 0,
-      "price": 0.04453,
+      "price": 0.04447,
       "rank": 9
     },
     {
       "symbol": "TRX",
       "name": "TRON",
       "market_cap": 0,
-      "price": 0.2799,
+      "price": 0.28,
       "rank": 10
     },
     {
       "symbol": "AVAX",
       "name": "Avalanche",
       "market_cap": 0,
-      "price": 5.567,
+      "price": 5.577,
       "rank": 11
     },
     {
@@ -315,21 +315,21 @@
       "symbol": "WBTC",
       "name": "Wrapped Bitcoin",
       "market_cap": 0,
-      "price": 44684.98,
+      "price": 44723.07,
       "rank": 14
     },
     {
       "symbol": "DOT",
       "name": "Polkadot",
       "market_cap": 0,
-      "price": 0.544,
+      "price": 0.543,
       "rank": 15
     },
     {
       "symbol": "LINK",
       "name": "Chainlink",
       "market_cap": 0,
-      "price": 6.992,
+      "price": 6.981,
       "rank": 16
     },
     {
@@ -350,21 +350,21 @@
       "symbol": "NEAR",
       "name": "NEAR Protocol",
       "market_cap": 0,
-      "price": 2.371,
+      "price": 2.365,
       "rank": 19
     },
     {
       "symbol": "BCH",
       "name": "Bitcoin Cash",
       "market_cap": 0,
-      "price": 180.1,
+      "price": 180.4,
       "rank": 20
     },
     {
       "symbol": "POL",
       "name": "Polygon",
       "market_cap": 0,
-      "price": 0.05721,
+      "price": 0.05717,
       "rank": 21
     }
   ]
