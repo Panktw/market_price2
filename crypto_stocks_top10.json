@@ -1,160 +1,83 @@
 {
-  "last_updated": "2026-12-16T10:04:56.218+08:00",
+  "last_updated": "2026-12-16T10:05:00.966+08:00",
   "stocks": [
-    {
-      "symbol": "WMT",
-      "name": "WMT",
-      "market_cap": 0,
-      "price": 120.36,
-      "rank": 1
-    },
-    {
-      "symbol": "VOO",
-      "name": "VOO",
-      "market_cap": 0,
-      "price": 633.02,
-      "rank": 2
-    },
     {
       "symbol": "TSLA",
       "name": "TSLA",
       "market_cap": 0,
       "price": 366.18,
-      "rank": 3
-    },
-    {
-      "symbol": "SPCX",
-      "name": "SPCX",
-      "market_cap": 0,
-      "price": 149.25,
-      "rank": 4
-    },
-    {
-      "symbol": "NVO",
-      "name": "NVO",
-      "market_cap": 0,
-      "price": 39.89,
-      "rank": 5
+      "rank": 1
     },
     {
       "symbol": "NVDA",
       "name": "NVDA",
       "market_cap": 0,
       "price": 119.22,
-      "rank": 6
+      "rank": 2
     },
     {
       "symbol": "MSFT",
       "name": "MSFT",
       "market_cap": 0,
       "price": 422.28,
-      "rank": 7
+      "rank": 3
     },
     {
       "symbol": "META",
       "name": "META",
       "market_cap": 0,
       "price": 657.72,
-      "rank": 8
-    },
-    {
-      "symbol": "MAGS",
-      "name": "MAGS",
-      "market_cap": 0,
-      "price": 61.71,
-      "rank": 9
-    },
-    {
-      "symbol": "MA",
-      "name": "MA",
-      "market_cap": 0,
-      "price": 639.88,
-      "rank": 10
-    },
-    {
-      "symbol": "LLY",
-      "name": "LLY",
-      "market_cap": 0,
-      "price": 1347.48,
-      "rank": 11
+      "rank": 4
     },
     {
       "symbol": "JPM",
       "name": "JPM",
       "market_cap": 0,
       "price": 290.41,
-      "rank": 12
+      "rank": 5
     },
     {
       "symbol": "GOOGL",
       "name": "GOOGL",
       "market_cap": 0,
       "price": 262.57,
-      "rank": 13
+      "rank": 6
     },
     {
-      "symbol": "GLDM",
-      "name": "GLDM",
+      "symbol": "GLW",
+      "name": "GLW",
       "market_cap": 0,
-      "price": 73.21,
-      "rank": 14
-    },
-    {
-      "symbol": "CRCL",
-      "name": "CRCL",
-      "market_cap": 0,
-      "price": 40.77,
-      "rank": 15
+      "price": 99.16,
+      "rank": 7
     },
     {
       "symbol": "COIN",
       "name": "COIN",
       "market_cap": 0,
       "price": 90.3,
-      "rank": 16
+      "rank": 8
     },
     {
       "symbol": "CLSK",
       "name": "CLSK",
       "market_cap": 0,
       "price": 4.35,
-      "rank": 17
+      "rank": 9
     },
     {
       "symbol": "BRK.A",
       "name": "BRK.A",
       "market_cap": 0,
       "price": 829700.0,
-      "rank": 18
-    },
-    {
-      "symbol": "ARKG",
-      "name": "ARKG",
-      "market_cap": 0,
-      "price": 41.47,
-      "rank": 19
-    },
-    {
-      "symbol": "AMZN",
-      "name": "AMZN",
-      "market_cap": 0,
-      "price": 250.87,
-      "rank": 20
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "market_cap": 0,
-      "price": 415.79,
-      "rank": 21
+      "rank": 10
     }
   ],
   "crypto": [
     {
-      "symbol": "BNB",
-      "name": "BNB",
+      "symbol": "ADA",
+      "name": "Cardano",
       "market_cap": 0,
-      "price": 432.58,
+      "price": 0.121,
       "rank": 1
     },
     {
@@ -165,67 +88,39 @@
       "rank": 2
     },
     {
-      "symbol": "USDC",
-      "name": "USDC",
-      "market_cap": 0,
-      "price": 1.00001,
-      "rank": 3
-    },
-    {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "market_cap": 0,
       "price": 0.04453,
+      "rank": 3
+    },
+    {
+      "symbol": "SHIB",
+      "name": "Shiba Inu",
+      "market_cap": 0,
+      "price": 0.00000314,
       "rank": 4
     },
     {
-      "symbol": "TRX",
-      "name": "TRON",
+      "symbol": "DOT",
+      "name": "Polkadot",
       "market_cap": 0,
-      "price": 0.2799,
+      "price": 0.544,
       "rank": 5
-    },
-    {
-      "symbol": "AVAX",
-      "name": "Avalanche",
-      "market_cap": 0,
-      "price": 5.577,
-      "rank": 6
-    },
-    {
-      "symbol": "TON",
-      "name": "Toncoin",
-      "market_cap": 0,
-      "price": 1.6,
-      "rank": 7
-    },
-    {
-      "symbol": "WBTC",
-      "name": "Wrapped Bitcoin",
-      "market_cap": 0,
-      "price": 44723.07,
-      "rank": 8
     },
     {
       "symbol": "LTC",
       "name": "Litecoin",
       "market_cap": 0,
       "price": 41.59,
-      "rank": 9
-    },
-    {
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "market_cap": 0,
-      "price": 2.371,
-      "rank": 10
+      "rank": 6
     },
     {
       "symbol": "POL",
       "name": "Polygon",
       "market_cap": 0,
       "price": 0.05721,
-      "rank": 11
+      "rank": 7
     }
   ]
 }
