@@ -1,67 +1,67 @@
 {
-  "last_updated": "2026-12-16T10:04:39.467+08:00",
+  "last_updated": "2026-12-16T10:04:44.868+08:00",
   "stocks": [
     {
-      "symbol": "WMT",
-      "name": "WMT",
+      "symbol": "XYZ",
+      "name": "XYZ",
       "market_cap": 0,
-      "price": 120.36,
+      "price": 72.18,
       "rank": 1
     },
     {
-      "symbol": "VOO",
-      "name": "VOO",
+      "symbol": "XOM",
+      "name": "XOM",
       "market_cap": 0,
-      "price": 633.02,
+      "price": 146.63,
       "rank": 2
-    },
-    {
-      "symbol": "V",
-      "name": "V",
-      "market_cap": 0,
-      "price": 417.06,
-      "rank": 3
     },
     {
       "symbol": "UNH",
       "name": "UNH",
       "market_cap": 0,
       "price": 337.76,
-      "rank": 4
+      "rank": 3
     },
     {
       "symbol": "TSLA",
       "name": "TSLA",
       "market_cap": 0,
       "price": 366.18,
-      "rank": 5
+      "rank": 4
     },
     {
       "symbol": "SPCX",
       "name": "SPCX",
       "market_cap": 0,
       "price": 149.25,
-      "rank": 6
+      "rank": 5
     },
     {
       "symbol": "NVDA",
       "name": "NVDA",
       "market_cap": 0,
       "price": 119.22,
-      "rank": 7
+      "rank": 6
     },
     {
       "symbol": "MSFT",
       "name": "MSFT",
       "market_cap": 0,
       "price": 422.28,
-      "rank": 8
+      "rank": 7
     },
     {
       "symbol": "META",
       "name": "META",
       "market_cap": 0,
       "price": 657.72,
+      "rank": 8
+    },
+    {
+      "symbol": "MAGS",
+      "name": "MAGS",
+      "market_cap": 0,
+      "price": 61.71,
       "rank": 9
     },
     {
@@ -72,17 +72,17 @@
       "rank": 10
     },
     {
+      "symbol": "LLY",
+      "name": "LLY",
+      "market_cap": 0,
+      "price": 1347.48,
+      "rank": 11
+    },
+    {
       "symbol": "JPM",
       "name": "JPM",
       "market_cap": 0,
       "price": 290.41,
-      "rank": 11
-    },
-    {
-      "symbol": "HD",
-      "name": "HD",
-      "market_cap": 0,
-      "price": 330.34,
       "rank": 12
     },
     {
@@ -93,61 +93,75 @@
       "rank": 13
     },
     {
-      "symbol": "GLW",
-      "name": "GLW",
+      "symbol": "GLDM",
+      "name": "GLDM",
       "market_cap": 0,
-      "price": 99.16,
+      "price": 73.21,
       "rank": 14
+    },
+    {
+      "symbol": "CRCL",
+      "name": "CRCL",
+      "market_cap": 0,
+      "price": 40.77,
+      "rank": 15
+    },
+    {
+      "symbol": "COIN",
+      "name": "COIN",
+      "market_cap": 0,
+      "price": 90.3,
+      "rank": 16
     },
     {
       "symbol": "CLSK",
       "name": "CLSK",
       "market_cap": 0,
       "price": 4.35,
-      "rank": 15
+      "rank": 17
     },
     {
       "symbol": "BRK.A",
       "name": "BRK.A",
       "market_cap": 0,
       "price": 829700.0,
-      "rank": 16
+      "rank": 18
     },
     {
       "symbol": "BLSH",
       "name": "BLSH",
       "market_cap": 0,
       "price": 22.11,
-      "rank": 17
+      "rank": 19
     },
     {
       "symbol": "ARKG",
       "name": "ARKG",
       "market_cap": 0,
       "price": 41.47,
-      "rank": 18
+      "rank": 20
     }
   ],
   "crypto": [
     {
-      "symbol": "ETH",
-      "name": "Ethereum",
+      "symbol": "ADA",
+      "name": "Cardano",
       "market_cap": 0,
-      "price": 1393.5,
+      "price": 0.121,
       "rank": 1
-    },
-    {
-      "symbol": "USDT",
-      "name": "Tether",
-      "market_cap": 0,
-      "price": 0.99879,
-      "rank": 2
     },
     {
       "symbol": "BNB",
       "name": "BNB",
       "market_cap": 0,
       "price": 432.58,
+      "rank": 2
+    },
+    {
+      "symbol": "USDC",
+      "name": "USDC",
+      "market_cap": 0,
+      "price": 1.00001,
       "rank": 3
     },
     {
@@ -165,25 +179,32 @@
       "rank": 5
     },
     {
+      "symbol": "TON",
+      "name": "Toncoin",
+      "market_cap": 0,
+      "price": 1.6,
+      "rank": 6
+    },
+    {
       "symbol": "WBTC",
       "name": "Wrapped Bitcoin",
       "market_cap": 0,
       "price": 44723.07,
-      "rank": 6
-    },
-    {
-      "symbol": "LINK",
-      "name": "Chainlink",
-      "market_cap": 0,
-      "price": 6.992,
       "rank": 7
     },
     {
-      "symbol": "SUI",
-      "name": "Sui",
+      "symbol": "LTC",
+      "name": "Litecoin",
       "market_cap": 0,
-      "price": 0.5379,
+      "price": 41.59,
       "rank": 8
+    },
+    {
+      "symbol": "BCH",
+      "name": "Bitcoin Cash",
+      "market_cap": 0,
+      "price": 180.4,
+      "rank": 9
     }
   ]
 }
