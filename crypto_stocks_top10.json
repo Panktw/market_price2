@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T10:06:01.685+08:00",
+  "last_updated": "2026-12-16T10:06:26.281+08:00",
   "stocks": [
     {
       "symbol": "XYZ",
@@ -224,7 +224,7 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "market_cap": 0,
-      "price": 44691.38,
+      "price": 44781.05,
       "rank": 1
     },
     {
@@ -259,7 +259,7 @@
       "symbol": "SOL",
       "name": "Solana",
       "market_cap": 0,
-      "price": 55.26,
+      "price": 55.36,
       "rank": 6
     },
     {
@@ -273,14 +273,14 @@
       "symbol": "XRP",
       "name": "XRP",
       "market_cap": 0,
-      "price": 0.7431,
+      "price": 0.7445,
       "rank": 8
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "market_cap": 0,
-      "price": 0.04447,
+      "price": 0.04453,
       "rank": 9
     },
     {
@@ -294,7 +294,7 @@
       "symbol": "AVAX",
       "name": "Avalanche",
       "market_cap": 0,
-      "price": 5.577,
+      "price": 5.567,
       "rank": 11
     },
     {
@@ -315,7 +315,7 @@
       "symbol": "WBTC",
       "name": "Wrapped Bitcoin",
       "market_cap": 0,
-      "price": 44723.07,
+      "price": 44684.98,
       "rank": 14
     },
     {
@@ -329,7 +329,7 @@
       "symbol": "LINK",
       "name": "Chainlink",
       "market_cap": 0,
-      "price": 6.981,
+      "price": 6.992,
       "rank": 16
     },
     {
@@ -343,14 +343,14 @@
       "symbol": "LTC",
       "name": "Litecoin",
       "market_cap": 0,
-      "price": 41.59,
+      "price": 41.63,
       "rank": 18
     },
     {
       "symbol": "NEAR",
       "name": "NEAR Protocol",
       "market_cap": 0,
-      "price": 2.365,
+      "price": 2.371,
       "rank": 19
     },
     {
@@ -364,7 +364,7 @@
       "symbol": "POL",
       "name": "Polygon",
       "market_cap": 0,
-      "price": 0.05717,
+      "price": 0.05721,
       "rank": 21
     }
   ]
