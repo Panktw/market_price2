@@ -1,698 +1,698 @@
 {
-     "last_updated": "2026-12-18T10:27:21.231+08:00",
+     "last_updated": "2026-12-23T11:41:14.387+08:00",
      "tw_stocks": [
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "0050",
                "name": "元大台灣50",
-               "price": "89.95",
-               "mavg_price": "91.53"
+               "price": "90.45",
+               "mavg_price": "91.47"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "0056",
                "name": "元大高股息",
-               "price": "45.31",
-               "mavg_price": "46.36"
+               "price": "45.23",
+               "mavg_price": "46.17"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "006208",
                "name": "富邦台50",
-               "price": "202.15",
-               "mavg_price": "206.05"
+               "price": "203.55",
+               "mavg_price": "205.91"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "00878",
                "name": "國泰永續高股息",
-               "price": "27.73",
-               "mavg_price": "28.37"
+               "price": "27.97",
+               "mavg_price": "28.29"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "00919",
                "name": "群益台灣精選高息",
-               "price": "25.57",
-               "mavg_price": "27.13"
+               "price": "26.15",
+               "mavg_price": "26.92"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "00929",
                "name": "復華台灣科技優息",
-               "price": "22.56",
-               "mavg_price": "22.84"
+               "price": "23.29",
+               "mavg_price": "22.88"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "00940",
                "name": "元大台灣價值高息",
-               "price": "11.12",
-               "mavg_price": "11.18"
+               "price": "11.45",
+               "mavg_price": "11.21"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "009816",
                "name": "凱基台灣TOP50",
-               "price": "13.22",
-               "mavg_price": "13.47"
+               "price": "13.23",
+               "mavg_price": "13.44"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "1101",
                "name": "台泥",
-               "price": "23.15",
-               "mavg_price": "24.12"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1102",
-               "name": "亞泥",
-               "price": "31.75",
-               "mavg_price": "32.12"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1216",
-               "name": "統一",
-               "price": "76.40",
-               "mavg_price": "77.32"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1301",
-               "name": "台塑",
-               "price": "57.60",
-               "mavg_price": "58.95"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1303",
-               "name": "南亞",
-               "price": "215.50",
-               "mavg_price": "233.62"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1326",
-               "name": "台化",
-               "price": "57.80",
-               "mavg_price": "60.92"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1402",
-               "name": "遠東新",
-               "price": "25.20",
-               "mavg_price": "25.63"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1503",
-               "name": "士電",
-               "price": "164.00",
-               "mavg_price": "161.92"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1504",
-               "name": "東元",
-               "price": "57.40",
-               "mavg_price": "57.90"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1605",
-               "name": "華新",
-               "price": "29.15",
-               "mavg_price": "28.87"
-          },
-          {
-               "date": "1151217",
-               "symbol": "1802",
-               "name": "台玻",
-               "price": "58.60",
-               "mavg_price": "61.10"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2002",
-               "name": "中鋼",
-               "price": "17.10",
-               "mavg_price": "17.34"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2059",
-               "name": "川湖",
-               "price": "5990.00",
-               "mavg_price": "6523.85"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2105",
-               "name": "正新",
-               "price": "28.40",
-               "mavg_price": "29.05"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2207",
-               "name": "和泰車",
-               "price": "555.00",
-               "mavg_price": "527.77"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2301",
-               "name": "光寶科",
-               "price": "213.50",
-               "mavg_price": "207.08"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2302",
-               "name": "麗正",
-               "price": "31.00",
-               "mavg_price": "30.68"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2303",
-               "name": "聯電",
-               "price": "86.10",
-               "mavg_price": "87.60"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2308",
-               "name": "台達電",
-               "price": "1035.00",
-               "mavg_price": "1060.38"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2317",
-               "name": "鴻海",
-               "price": "216.00",
-               "mavg_price": "216.15"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2324",
-               "name": "仁寶",
-               "price": "24.80",
-               "mavg_price": "25.17"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2327",
-               "name": "國巨*",
-               "price": "351.00",
-               "mavg_price": "358.38"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2330",
-               "name": "台積電",
-               "price": "2090.00",
-               "mavg_price": "2141.15"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2345",
-               "name": "智邦",
-               "price": "1830.00",
-               "mavg_price": "1626.54"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2347",
-               "name": "聯強",
-               "price": "74.90",
-               "mavg_price": "72.07"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2352",
-               "name": "佳世達",
-               "price": "25.75",
-               "mavg_price": "25.58"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2353",
-               "name": "宏碁",
-               "price": "28.15",
-               "mavg_price": "27.92"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2356",
-               "name": "英業達",
-               "price": "40.30",
-               "mavg_price": "40.72"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2357",
-               "name": "華碩",
-               "price": "759.00",
-               "mavg_price": "767.77"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2360",
-               "name": "致茂",
-               "price": "1020.00",
-               "mavg_price": "1124.38"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2376",
-               "name": "技嘉",
-               "price": "239.00",
-               "mavg_price": "241.04"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2377",
-               "name": "微星",
-               "price": "125.00",
-               "mavg_price": "124.04"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2379",
-               "name": "瑞昱",
-               "price": "680.00",
-               "mavg_price": "689.46"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2382",
-               "name": "廣達",
-               "price": "270.50",
-               "mavg_price": "267.88"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2383",
-               "name": "台光電",
-               "price": "4010.00",
-               "mavg_price": "3990.00"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2385",
-               "name": "群光",
-               "price": "94.00",
-               "mavg_price": "94.07"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2395",
-               "name": "研華",
-               "price": "706.00",
-               "mavg_price": "651.38"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2408",
-               "name": "南亞科",
-               "price": "317.50",
-               "mavg_price": "326.27"
-          },
-          {
-               "date": "1151217",
-               "symbol": "2409",
-               "name": "友達",
-               "price": "22.95",
+               "price": "23.65",
                "mavg_price": "24.05"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
+               "symbol": "1102",
+               "name": "亞泥",
+               "price": "32.10",
+               "mavg_price": "32.13"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1216",
+               "name": "統一",
+               "price": "77.20",
+               "mavg_price": "77.31"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1301",
+               "name": "台塑",
+               "price": "58.60",
+               "mavg_price": "58.99"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1303",
+               "name": "南亞",
+               "price": "191.00",
+               "mavg_price": "226.62"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1326",
+               "name": "台化",
+               "price": "58.30",
+               "mavg_price": "60.48"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1402",
+               "name": "遠東新",
+               "price": "26.40",
+               "mavg_price": "25.76"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1503",
+               "name": "士電",
+               "price": "169.00",
+               "mavg_price": "163.12"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1504",
+               "name": "東元",
+               "price": "60.30",
+               "mavg_price": "58.17"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1605",
+               "name": "華新",
+               "price": "29.40",
+               "mavg_price": "28.95"
+          },
+          {
+               "date": "1151222",
+               "symbol": "1802",
+               "name": "台玻",
+               "price": "53.00",
+               "mavg_price": "59.71"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2002",
+               "name": "中鋼",
+               "price": "17.40",
+               "mavg_price": "17.37"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2059",
+               "name": "川湖",
+               "price": "5470.00",
+               "mavg_price": "6374.38"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2105",
+               "name": "正新",
+               "price": "27.90",
+               "mavg_price": "28.87"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2207",
+               "name": "和泰車",
+               "price": "569.00",
+               "mavg_price": "534.38"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2301",
+               "name": "光寶科",
+               "price": "211.00",
+               "mavg_price": "208.09"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2302",
+               "name": "麗正",
+               "price": "33.20",
+               "mavg_price": "31.03"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2303",
+               "name": "聯電",
+               "price": "85.90",
+               "mavg_price": "87.46"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2308",
+               "name": "台達電",
+               "price": "1060.00",
+               "mavg_price": "1062.81"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2317",
+               "name": "鴻海",
+               "price": "225.50",
+               "mavg_price": "217.88"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2324",
+               "name": "仁寶",
+               "price": "25.80",
+               "mavg_price": "25.25"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2327",
+               "name": "國巨*",
+               "price": "339.50",
+               "mavg_price": "356.25"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2330",
+               "name": "台積電",
+               "price": "2145.00",
+               "mavg_price": "2143.75"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2345",
+               "name": "智邦",
+               "price": "1660.00",
+               "mavg_price": "1655.31"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2347",
+               "name": "聯強",
+               "price": "73.90",
+               "mavg_price": "72.47"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2352",
+               "name": "佳世達",
+               "price": "28.35",
+               "mavg_price": "26.02"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2353",
+               "name": "宏碁",
+               "price": "28.85",
+               "mavg_price": "28.07"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2356",
+               "name": "英業達",
+               "price": "40.75",
+               "mavg_price": "40.82"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2357",
+               "name": "華碩",
+               "price": "790.00",
+               "mavg_price": "770.69"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2360",
+               "name": "致茂",
+               "price": "952.00",
+               "mavg_price": "1099.75"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2376",
+               "name": "技嘉",
+               "price": "246.00",
+               "mavg_price": "240.97"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2377",
+               "name": "微星",
+               "price": "132.00",
+               "mavg_price": "125.34"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2379",
+               "name": "瑞昱",
+               "price": "850.00",
+               "mavg_price": "705.56"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2382",
+               "name": "廣達",
+               "price": "286.50",
+               "mavg_price": "270.97"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2383",
+               "name": "台光電",
+               "price": "3390.00",
+               "mavg_price": "3922.81"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2385",
+               "name": "群光",
+               "price": "96.40",
+               "mavg_price": "94.41"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2395",
+               "name": "研華",
+               "price": "818.00",
+               "mavg_price": "682.19"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2408",
+               "name": "南亞科",
+               "price": "288.50",
+               "mavg_price": "319.91"
+          },
+          {
+               "date": "1151222",
+               "symbol": "2409",
+               "name": "友達",
+               "price": "22.50",
+               "mavg_price": "23.76"
+          },
+          {
+               "date": "1151222",
                "symbol": "2412",
                "name": "中華電",
-               "price": "171.00",
-               "mavg_price": "166.54"
+               "price": "172.50",
+               "mavg_price": "167.66"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2454",
                "name": "聯發科",
-               "price": "3610.00",
-               "mavg_price": "3710.77"
+               "price": "3730.00",
+               "mavg_price": "3714.38"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2474",
                "name": "可成",
-               "price": "200.00",
-               "mavg_price": "200.19"
+               "price": "193.50",
+               "mavg_price": "198.75"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2498",
                "name": "宏達電",
-               "price": "31.35",
-               "mavg_price": "32.77"
+               "price": "33.00",
+               "mavg_price": "32.74"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2603",
                "name": "長榮",
-               "price": "252.00",
-               "mavg_price": "256.42"
+               "price": "259.50",
+               "mavg_price": "256.66"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2609",
                "name": "陽明",
-               "price": "58.70",
-               "mavg_price": "57.15"
+               "price": "60.80",
+               "mavg_price": "57.67"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2610",
                "name": "華航",
-               "price": "21.65",
-               "mavg_price": "21.39"
+               "price": "21.55",
+               "mavg_price": "21.43"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2615",
                "name": "萬海",
-               "price": "99.40",
-               "mavg_price": "101.04"
+               "price": "105.00",
+               "mavg_price": "101.31"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2618",
                "name": "長榮航",
-               "price": "45.60",
-               "mavg_price": "44.88"
+               "price": "46.75",
+               "mavg_price": "45.18"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2801",
                "name": "彰銀",
-               "price": "23.80",
-               "mavg_price": "25.05"
+               "price": "23.05",
+               "mavg_price": "24.75"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2812",
                "name": "台中銀",
-               "price": "14.70",
-               "mavg_price": "15.51"
+               "price": "15.25",
+               "mavg_price": "15.46"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2834",
                "name": "臺企銀",
-               "price": "15.55",
-               "mavg_price": "16.07"
+               "price": "15.70",
+               "mavg_price": "16.00"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2845",
                "name": "遠東銀",
                "price": "11.40",
-               "mavg_price": "11.83"
+               "mavg_price": "11.76"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2880",
                "name": "華南金",
-               "price": "38.30",
-               "mavg_price": "41.08"
+               "price": "34.80",
+               "mavg_price": "40.11"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2881",
                "name": "富邦金",
-               "price": "130.50",
-               "mavg_price": "127.04"
+               "price": "128.00",
+               "mavg_price": "127.34"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2881A",
                "name": "富邦特",
                "price": "61.00",
-               "mavg_price": "60.96"
+               "mavg_price": "60.97"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2882",
                "name": "國泰金",
-               "price": "94.50",
-               "mavg_price": "95.69"
+               "price": "95.90",
+               "mavg_price": "95.66"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2883",
                "name": "凱基金",
-               "price": "27.25",
-               "mavg_price": "28.82"
+               "price": "28.40",
+               "mavg_price": "28.75"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2884",
                "name": "玉山金",
-               "price": "37.95",
-               "mavg_price": "38.69"
+               "price": "38.05",
+               "mavg_price": "38.58"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2885",
                "name": "元大金",
-               "price": "57.30",
-               "mavg_price": "60.92"
+               "price": "58.90",
+               "mavg_price": "60.58"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2886",
                "name": "兆豐金",
-               "price": "46.20",
-               "mavg_price": "47.09"
+               "price": "42.20",
+               "mavg_price": "46.47"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2887",
                "name": "台新新光金",
-               "price": "29.90",
-               "mavg_price": "31.75"
+               "price": "31.30",
+               "mavg_price": "31.64"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2891",
                "name": "中信金",
-               "price": "54.60",
-               "mavg_price": "60.43"
+               "price": "55.10",
+               "mavg_price": "59.30"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2892",
                "name": "第一金",
-               "price": "34.25",
-               "mavg_price": "36.13"
+               "price": "33.00",
+               "mavg_price": "35.72"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2903",
                "name": "遠百",
-               "price": "18.85",
-               "mavg_price": "19.55"
+               "price": "19.15",
+               "mavg_price": "19.49"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "2912",
                "name": "統一超",
                "price": "201.00",
-               "mavg_price": "203.50"
+               "mavg_price": "203.09"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3008",
                "name": "大立光",
-               "price": "4280.00",
-               "mavg_price": "4242.31"
+               "price": "4155.00",
+               "mavg_price": "4222.50"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3017",
                "name": "奇鋐",
-               "price": "2580.00",
-               "mavg_price": "2589.23"
+               "price": "2345.00",
+               "mavg_price": "2562.19"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3034",
                "name": "聯詠",
-               "price": "433.50",
-               "mavg_price": "441.46"
+               "price": "445.00",
+               "mavg_price": "441.94"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3037",
                "name": "欣興",
-               "price": "656.00",
-               "mavg_price": "685.23"
+               "price": "586.00",
+               "mavg_price": "673.62"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3045",
                "name": "台灣大",
-               "price": "127.00",
-               "mavg_price": "125.96"
+               "price": "126.50",
+               "mavg_price": "126.25"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3231",
                "name": "緯創",
-               "price": "144.00",
-               "mavg_price": "154.96"
+               "price": "148.00",
+               "mavg_price": "153.97"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3443",
                "name": "創意",
-               "price": "6895.00",
-               "mavg_price": "6415.38"
+               "price": "6700.00",
+               "mavg_price": "6478.75"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3702",
                "name": "大聯大",
-               "price": "84.70",
-               "mavg_price": "80.48"
+               "price": "85.70",
+               "mavg_price": "81.46"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "3711",
                "name": "日月光投控",
-               "price": "534.00",
-               "mavg_price": "534.42"
+               "price": "530.00",
+               "mavg_price": "534.47"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "4904",
                "name": "遠傳",
-               "price": "103.00",
-               "mavg_price": "104.42"
+               "price": "102.50",
+               "mavg_price": "104.19"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "4938",
                "name": "和碩",
-               "price": "81.50",
-               "mavg_price": "82.53"
+               "price": "84.30",
+               "mavg_price": "82.79"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "5434",
                "name": "崇越",
-               "price": "419.50",
-               "mavg_price": "421.08"
+               "price": "418.00",
+               "mavg_price": "420.53"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "5871",
                "name": "中租-KY",
-               "price": "94.40",
-               "mavg_price": "94.75"
+               "price": "95.00",
+               "mavg_price": "94.81"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "5871A",
                "name": "中租-KY甲特",
-               "price": "98.20",
-               "mavg_price": "98.32"
+               "price": "98.70",
+               "mavg_price": "98.35"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "5876",
                "name": "上海商銀",
-               "price": "49.85",
-               "mavg_price": "50.77"
+               "price": "50.10",
+               "mavg_price": "50.70"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "5880",
                "name": "合庫金",
-               "price": "24.45",
-               "mavg_price": "25.75"
+               "price": "24.80",
+               "mavg_price": "25.60"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "6213",
                "name": "聯茂",
-               "price": "517.00",
-               "mavg_price": "502.81"
+               "price": "435.50",
+               "mavg_price": "493.84"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "6239",
                "name": "力成",
-               "price": "193.50",
-               "mavg_price": "201.88"
+               "price": "196.00",
+               "mavg_price": "200.84"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "6415",
                "name": "矽力*-KY",
-               "price": "339.50",
-               "mavg_price": "321.00"
+               "price": "337.50",
+               "mavg_price": "324.09"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "6515",
                "name": "穎崴",
-               "price": "3340.00",
-               "mavg_price": "3465.00"
+               "price": "2955.00",
+               "mavg_price": "3385.62"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "6669",
                "name": "緯穎",
-               "price": "1565.00",
-               "mavg_price": "1503.85"
+               "price": "1625.00",
+               "mavg_price": "1528.12"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "6770",
                "name": "力積電",
-               "price": "49.00",
-               "mavg_price": "50.08"
+               "price": "47.80",
+               "mavg_price": "49.71"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "8046",
                "name": "南電",
-               "price": "539.00",
-               "mavg_price": "635.19"
+               "price": "494.00",
+               "mavg_price": "610.97"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "9904",
                "name": "寶成",
-               "price": "23.85",
-               "mavg_price": "24.49"
+               "price": "24.20",
+               "mavg_price": "24.43"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "9910",
                "name": "豐泰",
-               "price": "57.10",
-               "mavg_price": "55.28"
+               "price": "54.00",
+               "mavg_price": "55.38"
           },
           {
-               "date": "1151217",
+               "date": "1151222",
                "symbol": "9945",
                "name": "潤泰新",
-               "price": "24.60",
-               "mavg_price": "25.28"
+               "price": "25.85",
+               "mavg_price": "25.31"
           }
      ]
 }
